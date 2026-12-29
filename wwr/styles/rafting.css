@@ -481,9 +481,6 @@ table {
     font-size: x-large;
 }
 
-.purpose p {
-    align-self: start;
-}
 
 .employees figure {
     width: 250px;
@@ -525,12 +522,7 @@ table {
     top: 970px;
 }
 
-.purpose fieldset {
-    grid-column: 2;
-    display: grid;
-    grid-template-columns: 1.25rem;
-    border: none;
 
-}
+
 
 
