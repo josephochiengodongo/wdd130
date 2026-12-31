@@ -412,7 +412,7 @@ td:nth-child(3n+3){
     align-self: start;
     display: flex;
     flex-direction: row;
-    height: 100px;
+    height: 80px;
 
     
 }
@@ -538,7 +538,7 @@ table {
   color: #222;
   position: relative;
   left: 57%;
-  bottom: 300px;
+  bottom: 330px;
 }
 
 .contact-form label {
